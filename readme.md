@@ -1,0 +1,2 @@
+#This is for the traffic light
+this code makes red light to blink for 5s and yellow for 2s and green for 5 s
